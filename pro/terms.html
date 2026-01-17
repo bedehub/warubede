@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms of Service - WaruBede</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #0f0f0f 0%, #1a1a2e 100%);
+            color: #e0e0e0;
+            line-height: 1.6;
+            min-height: 100vh;
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        /* Snowflakes Animation */
+        .snowflake {
+            position: fixed;
+            top: -10px;
+            z-index: 1;
+            color: rgba(255, 255, 255, 0.3);
+            font-size: 1em;
+            animation: fall linear infinite;
+        }
+
+        @keyframes fall {
+            to {
+                transform: translateY(100vh);
+            }
+        }
+
+        /* Header */
+        header {
+            background: rgba(15, 15, 15, 0.95);
+            padding: 1rem 2rem;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 20px rgba(0, 255, 255, 0.1);
+        }
+
+        nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #fff;
+        }
+
+        .logo-icon {
+            width: 40px;
+            height: 40px;
+            background: linear-gradient(135deg, #00d4ff, #0099ff);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: #e0e0e0;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: #00d4ff;
+        }
+
+        .contact-btn {
+            background: #00d4ff;
+            color: #0f0f0f;
+            padding: 0.7rem 1.5rem;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: all 0.3s;
+        }
+
+        .contact-btn:hover {
+            background: #00ffff;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 20px rgba(0, 212, 255, 0.4);
+        }
+
+        /* Main Content */
+        main {
+            max-width: 900px;
+            margin: 120px auto 60px;
+            padding: 0 2rem;
+            position: relative;
+            z-index: 2;
+        }
+
+        .header-section {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        h1 {
+            font-size: 3rem;
+            background: linear-gradient(135deg, #00d4ff, #00ffff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 1rem;
+        }
+
+        .last-updated {
+            color: #888;
+            font-size: 0.9rem;
+        }
+
+        .content-section {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            padding: 2.5rem;
+            margin-bottom: 2rem;
+            border: 1px solid rgba(0, 212, 255, 0.2);
+        }
+
+        h2 {
+            color: #00d4ff;
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid rgba(0, 212, 255, 0.3);
+        }
+
+        h3 {
+            color: #00ffff;
+            font-size: 1.3rem;
+            margin: 1.5rem 0 0.8rem;
+        }
+
+        p {
+            margin-bottom: 1rem;
+            color: #b0b0b0;
+        }
+
+        ul {
+            margin-left: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        li {
+            margin-bottom: 0.5rem;
+            color: #b0b0b0;
+        }
+
+        strong {
+            color: #00d4ff;
+        }
+
+        .highlight-box {
+            background: rgba(0, 212, 255, 0.1);
+            border-left: 4px solid #00d4ff;
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+            border-radius: 5px;
+        }
+
+        /* Footer */
+        footer {
+            background: rgba(15, 15, 15, 0.95);
+            padding: 2rem;
+            text-align: center;
+            margin-top: 4rem;
+            border-top: 1px solid rgba(0, 212, 255, 0.2);
+        }
+
+        footer p {
+            color: #888;
+            margin: 0;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2rem;
+            }
+
+            .content-section {
+                padding: 1.5rem;
+            }
+
+            .nav-links {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Snowflakes -->
+    <div class="snowflake" style="left: 10%; animation-duration: 10s;">❄</div>
+    <div class="snowflake" style="left: 20%; animation-duration: 12s; animation-delay: 2s;">❄</div>
+    <div class="snowflake" style="left: 30%; animation-duration: 8s; animation-delay: 4s;">❄</div>
+    <div class="snowflake" style="left: 40%; animation-duration: 14s;">❄</div>
+    <div class="snowflake" style="left: 50%; animation-duration: 11s; animation-delay: 3s;">❄</div>
+    <div class="snowflake" style="left: 60%; animation-duration: 9s; animation-delay: 1s;">❄</div>
+    <div class="snowflake" style="left: 70%; animation-duration: 13s; animation-delay: 5s;">❄</div>
+    <div class="snowflake" style="left: 80%; animation-duration: 10px; animation-delay: 2s;">❄</div>
+    <div class="snowflake" style="left: 90%; animation-duration: 12s;">❄</div>
+
+    <!-- Header -->
+    <header>
+        <nav>
+            <div class="logo">
+                <img src="../images/icon.png" alt="" width="100px" height="70px">
+                <span class="logo-text">Waru<span>Bede</span></span>
+            </div>
+           <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../index.html#about">About</a></li>
+                <li><a href="../index.html#project">Project</a></li>
+                <li><a href="../index.html#blog">Blog</a></li>
+            </ul>
+            <a href="https://wa.me/message/JG7MUWRYDFRRF1" class="contact-btn">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <div class="header-section">
+            <h1>Terms of Service</h1>
+            <p class="last-updated">Terakhir diperbarui: 17 Januari 2026</p>
+        </div>
+
+        <div class="content-section">
+            <h2>1. Penerimaan Ketentuan</h2>
+            <p>Dengan mengakses dan menggunakan layanan WaruBede, Anda menyetujui untuk terikat oleh Ketentuan Layanan ini. Jika Anda tidak setuju dengan ketentuan ini, mohon untuk tidak menggunakan layanan kami.</p>
+            <div class="highlight-box">
+                <strong>Penting:</strong> Ketentuan ini merupakan perjanjian yang mengikat secara hukum antara Anda dan WaruBede.
+            </div>
+        </div>
+
+        <div class="content-section">
+            <h2>2. Definisi Layanan</h2>
+            <p>WaruBede menyediakan layanan desain kreatif yang meliputi:</p>
+            <ul>
+                <li>Desain grafis dan branding</li>
+                <li>Desain website dan aplikasi (UI/UX)</li>
+                <li>Desain konten digital dan media sosial</li>
+                <li>Konsultasi desain dan strategi visual</li>
+                <li>Layanan desain lainnya sesuai kesepakatan</li>
+            </ul>
+        </div>
+
+        <div class="content-section">
+            <h2>3. Akun Pengguna</h2>
+            
+            <h3>3.1 Registrasi</h3>
+            <p>Anda bertanggung jawab untuk menjaga kerahasiaan informasi akun Anda dan semua aktivitas yang terjadi pada akun Anda.</p>
+            
+            <h3>3.2 Kewajiban Pengguna</h3>
+            <ul>
+                <li>Memberikan informasi yang akurat dan terkini</li>
+                <li>Menjaga keamanan password Anda</li>
+                <li>Segera memberitahu kami jika ada penggunaan tidak sah</li>
+                <li>Bertanggung jawab atas semua aktivitas di akun Anda</li>
+            </ul>
+        </div>
+
+        <div class="content-section">
+            <h2>4. Penggunaan Layanan</h2>
+            
+            <h3>4.1 Penggunaan yang Diizinkan</h3>
+            <p>Anda setuju untuk menggunakan layanan kami hanya untuk tujuan yang sah dan sesuai dengan hukum yang berlaku.</p>
+            
+            <h3>4.2 Penggunaan yang Dilarang</h3>
+            <p>Anda <strong>tidak diperbolehkan</strong> untuk:</p>
+            <ul>
+                <li>Menggunakan layanan untuk tujuan ilegal atau tidak etis</li>
+                <li>Melanggar hak kekayaan intelektual pihak lain</li>
+                <li>Mengirimkan konten yang mengandung virus atau malware</li>
+                <li>Menyalahgunakan atau mengganggu operasi layanan kami</li>
+                <li>Menggunakan layanan untuk spam atau phishing</li>
+                <li>Mencoba mengakses sistem tanpa otorisasi</li>
+            </ul>
+        </div>
+
+        <div class="content-section">
+            <h2>5. Kekayaan Intelektual</h2>
+            
+            <h3>5.1 Hak Cipta Kami</h3>
+            <p>Semua konten, desain, logo, dan materi yang ada di website WaruBede dilindungi oleh hak cipta dan merupakan properti kami atau pemberi lisensi kami.</p>
+            
+            <h3>5.2 Hak Atas Karya Desain</h3>
+            <ul>
+                <li><strong>Sebelum pembayaran penuh:</strong> Semua hak cipta tetap menjadi milik WaruBede</li>
+                <li><strong>Setelah pembayaran penuh:</strong> Hak penggunaan komersial dialihkan kepada klien sesuai kesepakatan</li>
+                <li><strong>Portofolio:</strong> WaruBede berhak menggunakan karya untuk keperluan portofolio dan promosi</li>
+            </ul>
+        </div>
+
+        <div class="content-section">
+            <h2>6. Pembayaran dan Pengembalian Dana</h2>
+            
+            <h3>6.1 Harga dan Pembayaran</h3>
+            <ul>
+                <li>Harga layanan akan dikonfirmasi dalam proposal atau invoice</li>
+                <li>Pembayaran harus dilakukan sesuai dengan jadwal yang disepakati</li>
+                <li>DP (Down Payment) biasanya 50% dari total biaya proyek</li>
+                <li>Pelunasan dilakukan sebelum penyerahan file final</li>
+            </ul>
+            
+            <h3>6.2 Kebijakan Pengembalian Dana</h3>
+            <p>Pengembalian dana dapat dipertimbangkan dalam kondisi berikut:</p>
+            <ul>
+                <li>Pembatalan sebelum pekerjaan dimulai: pengembalian 100% DP</li>
+                <li>Pembatalan setelah pekerjaan dimulai: disesuaikan dengan progress pekerjaan</li>
+                <li>Kegagalan kami memenuhi deliverables yang disepakati</li>
+            </ul>
+        </div>
+
+        <div class="content-section">
+            <h2>7. Revisi dan Persetujuan</h2>
+            <ul>
+                <li>Jumlah revisi ditentukan dalam kesepakatan awal</li>
+                <li>Revisi tambahan akan dikenakan biaya terpisah</li>
+                <li>Klien harus memberikan feedback yang jelas dan konstruktif</li>
+                <li>Persetujuan final harus diberikan secara tertulis</li>
+            </ul>
+        </div>
+
+        <div class="content-section">
+            <h2>8. Waktu Pengerjaan</h2>
+            <p>Timeline proyek akan disepakati di awal. Keterlambatan dapat terjadi jika:</p>
+            <ul>
+                <li>Feedback atau materi dari klien terlambat</li>
+                <li>Terjadi permintaan perubahan scope pekerjaan</li>
+                <li>Force majeure (bencana alam, pandemi, dll)</li>
+            </ul>
+        </div>
+
+        <div class="content-section">
+            <h2>9. Tanggung Jawab dan Batasan</h2>
+            
+            <h3>9.1 Batasan Tanggung Jawab</h3>
+            <p>WaruBede tidak bertanggung jawab atas:</p>
+            <ul>
+                <li>Kerugian tidak langsung atau konsekuensial</li>
+                <li>Kehilangan data atau profit</li>
+                <li>Kerusakan yang disebabkan oleh kesalahan klien</li>
+                <li>Hasil yang tidak sesuai ekspektasi subjektif</li>
+            </ul>
+            
+            <h3>9.2 Ganti Rugi</h3>
+            <p>Total ganti rugi kami terbatas pada jumlah yang Anda bayarkan untuk layanan yang bermasalah.</p>
+        </div>
+
+        <div class="content-section">
+            <h2>10. Kerahasiaan</h2>
+            <p>Kami berkomitmen untuk menjaga kerahasiaan informasi bisnis Anda. Kedua belah pihak setuju untuk:</p>
+            <ul>
+                <li>Tidak mengungkapkan informasi rahasia tanpa izin</li>
+                <li>Menggunakan informasi hanya untuk tujuan proyek</li>
+                <li>Mengembalikan atau menghapus informasi setelah proyek selesai</li>
+            </ul>
+        </div>
+
+        <div class="content-section">
+            <h2>11. Pemutusan Layanan</h2>
+            <p>Kami berhak menghentikan layanan jika:</p>
+            <ul>
+                <li>Anda melanggar ketentuan layanan ini</li>
+                <li>Terjadi keterlambatan pembayaran</li>
+                <li>Klien tidak responsif dalam waktu yang wajar</li>
+                <li>Terdapat pelanggaran hukum</li>
+            </ul>
+        </div>
+
+        <div class="content-section">
+            <h2>12. Perubahan Ketentuan</h2>
+            <p>Kami berhak mengubah Ketentuan Layanan ini kapan saja. Perubahan akan berlaku setelah dipublikasikan di website. Penggunaan layanan setelah perubahan berarti Anda menyetujui ketentuan yang diperbarui.</p>
+        </div>
+
+        <div class="content-section">
+            <h2>13. Hukum yang Berlaku</h2>
+            <p>Ketentuan ini diatur oleh hukum Republik Indonesia. Setiap sengketa akan diselesaikan melalui mediasi terlebih dahulu, dan jika diperlukan, melalui pengadilan yang berwenang di Indonesia.</p>
+        </div>
+
+        <div class="content-section">
+            <h2>14. Kontak</h2>
+            <p>Jika Anda memiliki pertanyaan tentang Ketentuan Layanan ini, silakan hubungi kami:</p>
+              <p>
+                <strong>Email:</strong> privacy@warubede.unaux.com<br>
+                <strong>Telepon:</strong> +62 857-7127-2179<br>
+                <strong>Alamat:</strong> JL.Tipar Raya Kantor warubede Jakarta Selatan
+            </p>
+        </div>
+
+        <div class="highlight-box">
+            <p style="margin: 0;"><strong>Dengan menggunakan layanan WaruBede, Anda mengakui bahwa Anda telah membaca, memahami, dan menyetujui untuk terikat oleh Ketentuan Layanan ini.</strong></p>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 WaruBede. All rights reserved.</p>
+    </footer>
+</body>
+</html>

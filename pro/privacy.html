@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="../images/icon.png" type="image/x-icon">
+    <title>Privacy Policy - WaruBede</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #0f0f0f 0%, #1a1a2e 100%);
+            color: #e0e0e0;
+            line-height: 1.6;
+            min-height: 100vh;
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        /* Snowflakes Animation */
+        .snowflake {
+            position: fixed;
+            top: -10px;
+            z-index: 1;
+            color: rgba(255, 255, 255, 0.3);
+            font-size: 1em;
+            animation: fall linear infinite;
+        }
+
+        @keyframes fall {
+            to {
+                transform: translateY(100vh);
+            }
+        }
+
+        /* Header */
+        header {
+            background: rgba(15, 15, 15, 0.95);
+            padding: 1rem 2rem;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 20px rgba(0, 255, 255, 0.1);
+        }
+
+        nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #fff;
+        }
+
+        .logo-icon {
+            width: 40px;
+            height: 40px;
+            background: linear-gradient(135deg, #00d4ff, #0099ff);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: #e0e0e0;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: #00d4ff;
+        }
+
+        .contact-btn {
+            background: #00d4ff;
+            color: #0f0f0f;
+            padding: 0.7rem 1.5rem;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: all 0.3s;
+        }
+
+        .contact-btn:hover {
+            background: #00ffff;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 20px rgba(0, 212, 255, 0.4);
+        }
+
+        /* Main Content */
+        main {
+            max-width: 900px;
+            margin: 120px auto 60px;
+            padding: 0 2rem;
+            position: relative;
+            z-index: 2;
+        }
+
+        .header-section {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        h1 {
+            font-size: 3rem;
+            background: linear-gradient(135deg, #00d4ff, #00ffff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 1rem;
+        }
+
+        .last-updated {
+            color: #888;
+            font-size: 0.9rem;
+        }
+
+        .content-section {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            padding: 2.5rem;
+            margin-bottom: 2rem;
+            border: 1px solid rgba(0, 212, 255, 0.2);
+        }
+
+        h2 {
+            color: #00d4ff;
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid rgba(0, 212, 255, 0.3);
+        }
+
+        h3 {
+            color: #00ffff;
+            font-size: 1.3rem;
+            margin: 1.5rem 0 0.8rem;
+        }
+
+        p {
+            margin-bottom: 1rem;
+            color: #b0b0b0;
+        }
+
+        ul {
+            margin-left: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        li {
+            margin-bottom: 0.5rem;
+            color: #b0b0b0;
+        }
+
+        strong {
+            color: #00d4ff;
+        }
+
+        /* Footer */
+        footer {
+            background: rgba(15, 15, 15, 0.95);
+            padding: 2rem;
+            text-align: center;
+            margin-top: 4rem;
+            border-top: 1px solid rgba(0, 212, 255, 0.2);
+        }
+
+        footer p {
+            color: #888;
+            margin: 0;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2rem;
+            }
+
+            .content-section {
+                padding: 1.5rem;
+            }
+
+            .nav-links {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Snowflakes -->
+    <div class="snowflake" style="left: 10%; animation-duration: 10s;">❄</div>
+    <div class="snowflake" style="left: 20%; animation-duration: 12s; animation-delay: 2s;">❄</div>
+    <div class="snowflake" style="left: 30%; animation-duration: 8s; animation-delay: 4s;">❄</div>
+    <div class="snowflake" style="left: 40%; animation-duration: 14s;">❄</div>
+    <div class="snowflake" style="left: 50%; animation-duration: 11s; animation-delay: 3s;">❄</div>
+    <div class="snowflake" style="left: 60%; animation-duration: 9s; animation-delay: 1s;">❄</div>
+    <div class="snowflake" style="left: 70%; animation-duration: 13s; animation-delay: 5s;">❄</div>
+    <div class="snowflake" style="left: 80%; animation-duration: 10s; animation-delay: 2s;">❄</div>
+    <div class="snowflake" style="left: 90%; animation-duration: 12s;">❄</div>
+
+    <!-- Header -->
+    <header>
+        <nav>
+            <div class="logo">
+                 <img src="../images/icon.png" alt="" width="100px" height="70px">
+                     <span class="logo-text">Waru<span>Bede</span></span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../index.html#about">About</a></li>
+                <li><a href="../index.html#project">Project</a></li>
+                <li><a href="../index.html#blog">Blog</a></li>
+            </ul>
+            <a href="https://wa.me/message/JG7MUWRYDFRRF1" class="contact-btn">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <div class="header-section">
+            <h1>Privacy Policy</h1>
+            <p class="last-updated">Terakhir diperbarui: 17 Januari 2026</p>
+        </div>
+
+        <div class="content-section">
+            <h2>1. Pendahuluan</h2>
+            <p>Selamat datang di WaruBede. Kami menghargai privasi Anda dan berkomitmen untuk melindungi data pribadi Anda. Kebijakan Privasi ini menjelaskan bagaimana kami mengumpulkan, menggunakan, dan melindungi informasi Anda ketika Anda menggunakan layanan desain kami.</p>
+        </div>
+
+        <div class="content-section">
+            <h2>2. Informasi yang Kami Kumpulkan</h2>
+            
+            <h3>2.1 Informasi Personal</h3>
+            <p>Kami dapat mengumpulkan informasi berikut:</p>
+            <ul>
+                <li>Nama lengkap</li>
+                <li>Alamat email</li>
+                <li>Nomor telepon</li>
+                <li>Nama perusahaan</li>
+                <li>Alamat bisnis</li>
+            </ul>
+
+            <h3>2.2 Informasi Teknis</h3>
+            <ul>
+                <li>Alamat IP</li>
+                <li>Jenis browser</li>
+                <li>Sistem operasi</li>
+                <li>Data cookies</li>
+                <li>Riwayat kunjungan website</li>
+            </ul>
+        </div>
+
+        <div class="content-section">
+            <h2>3. Bagaimana Kami Menggunakan Informasi Anda</h2>
+            <p>Informasi yang kami kumpulkan digunakan untuk:</p>
+            <ul>
+                <li>Menyediakan dan meningkatkan layanan desain kami</li>
+                <li>Berkomunikasi dengan Anda tentang proyek</li>
+                <li>Mengirimkan update, newsletter, dan materi promosi</li>
+                <li>Menganalisis penggunaan website untuk perbaikan</li>
+                <li>Mencegah penipuan dan meningkatkan keamanan</li>
+                <li>Mematuhi kewajiban hukum</li>
+            </ul>
+        </div>
+
+        <div class="content-section">
+            <h2>4. Berbagi Informasi</h2>
+            <p>Kami <strong>tidak akan</strong> menjual, menyewakan, atau membagikan informasi pribadi Anda kepada pihak ketiga, kecuali:</p>
+            <ul>
+                <li>Dengan persetujuan eksplisit Anda</li>
+                <li>Kepada penyedia layanan yang membantu operasional bisnis kami</li>
+                <li>Untuk mematuhi kewajiban hukum</li>
+                <li>Untuk melindungi hak dan keamanan kami</li>
+            </ul>
+        </div>
+
+        <div class="content-section">
+            <h2>5. Keamanan Data</h2>
+            <p>Kami menerapkan langkah-langkah keamanan teknis dan organisasi untuk melindungi data Anda, termasuk:</p>
+            <ul>
+                <li>Enkripsi data saat transmisi (SSL/TLS)</li>
+                <li>Kontrol akses yang ketat</li>
+                <li>Pemantauan keamanan reguler</li>
+                <li>Backup data berkala</li>
+            </ul>
+        </div>
+
+        <div class="content-section">
+            <h2>6. Cookies</h2>
+            <p>Website kami menggunakan cookies untuk meningkatkan pengalaman pengguna. Anda dapat mengatur browser Anda untuk menolak cookies, namun ini mungkin mempengaruhi fungsionalitas website.</p>
+        </div>
+
+        <div class="content-section">
+            <h2>7. Hak Anda</h2>
+            <p>Anda memiliki hak untuk:</p>
+            <ul>
+                <li>Mengakses data pribadi Anda</li>
+                <li>Memperbaiki data yang tidak akurat</li>
+                <li>Menghapus data Anda</li>
+                <li>Membatasi pemrosesan data</li>
+                <li>Portabilitas data</li>
+                <li>Menarik persetujuan kapan saja</li>
+            </ul>
+        </div>
+
+        <div class="content-section">
+            <h2>8. Penyimpanan Data</h2>
+            <p>Kami menyimpan data pribadi Anda hanya selama diperlukan untuk tujuan yang dijelaskan dalam kebijakan ini atau sesuai dengan persyaratan hukum.</p>
+        </div>
+
+        <div class="content-section">
+            <h2>9. Perubahan Kebijakan</h2>
+            <p>Kami dapat memperbarui Kebijakan Privasi ini dari waktu ke waktu. Perubahan akan diposting di halaman ini dengan tanggal "Terakhir diperbarui" yang baru.</p>
+        </div>
+
+        <div class="content-section">
+            <h2>10. Hubungi Kami</h2>
+            <p>Jika Anda memiliki pertanyaan tentang Kebijakan Privasi ini, silakan hubungi kami:</p>
+            <p>
+                <strong>Email:</strong> privacy@warubede.unaux.com<br>
+                <strong>Telepon:</strong> +62 857-7127-2179<br>
+                <strong>Alamat:</strong> JL.Tipar Raya Kantor warubede Jakarta Selatan
+            </p>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 WaruBede. All rights reserved.</p>
+    </footer>
+</body>
+</html>
